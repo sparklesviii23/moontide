@@ -1,10 +1,10 @@
 // The prompt library. It always lives in this browser, and when the Moontide app is running
-// it also syncs with one shared file on disk. Edits merge per item, so neither side can erase the other.
+// it also syncs with one shared file on disk. Without the app, shed.js keeps it in the browser's database. Edits merge per item, so neither side can erase the other.
 (() => {
   const MT = window.MT = window.MT || {}, KEY = 'moontide.library';
   const served = /^https?:$/.test(location.protocol) && ['localhost', '127.0.0.1'].includes(location.hostname);
   const listeners = new Set(), KINDS = ['folders', 'prompts', 'packs', 'models', 'people', 'bits', 'prefs', 'islands'], blank = () => ({ version: 4, folders: {}, prompts: {}, packs: {}, models: {}, people: {}, bits: {}, prefs: {}, islands: {} });
-  let data = blank(), rev = -1, dirty = false, busy = false, again = false, timer = 0, online = false, stamp = 0;
+  let data = blank(), rev = -1, dirty = false, busy = false, again = false, timer = 0, online = false, stamp = 0, full = false;
 
   const now = () => stamp = Math.max(Date.now(), stamp + 1);
   const id = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
@@ -18,13 +18,26 @@
     return { out, fromA, fromB };
   }
   const read = () => { try { const d = JSON.parse(localStorage.getItem(KEY)); return valid(d) ? { ...blank(), ...d } : null; } catch { return null; } };
-  function keep() { try { localStorage.setItem(KEY, JSON.stringify(data)); } catch { if (!online) MT.toast?.('This browser is out of storage. Export your prompts to keep them safe.'); } }
+  const warn = () => MT.toast?.('This browser is out of storage. Export your prompts to keep them safe.');
+  // Without the app the browser's database is the main copy. The small store is quick but holds about 5 MB, so a library
+  // that outgrows it leaves only its newest changes there. They are safe at once, even if the tab closes before the database is done.
+  const LATE = KEY + '.late.', mine = LATE + id(); let saved = 0, met = [];
+  function keep() {
+    if (!full) try { localStorage.setItem(KEY, JSON.stringify(data)); return; } catch { if (served) { if (!online) warn(); return; } full = true; }
+    const late = blank(); for (const k of KINDS) for (const x of Object.values(data[k])) if ((x.m || 0) > saved) late[k][x.id] = x; try { localStorage.setItem(mine, JSON.stringify(late)); } catch {}
+  }
+  function lateOnes() { for (let i = 0; i < localStorage.length; i++) { const k = localStorage.key(i); if (k.startsWith(LATE)) try { const d = JSON.parse(localStorage.getItem(k)); if (valid(d)) { data = merge(data, { ...blank(), ...d }).out; met.push(k); } } catch {} } if (met.length) dirty = true; }
+  async function shelve() {
+    if (!MT.shed) return false; const mark = now(), old = met; dirty = false;
+    try { await MT.shed.keep(data, merge); saved = Math.max(saved, mark); met = met.filter(k => !old.includes(k)); if (full) { localStorage.removeItem(KEY); keep(); } old.forEach(k => localStorage.removeItem(k)); } catch { dirty = true; if (full) warn(); }
+    return false;
+  }
   let gen = 0, hold = 0, held = false; const emit = why => { gen++; if (hold && why !== 'status') { held = true; return; } listeners.forEach(f => f(why)); };
   const setOnline = v => { if (online !== v) { online = v; emit('status'); } };
   const call = async (path, opt = {}, ms = 4000) => { const c = new AbortController(), t = setTimeout(() => c.abort(), ms); try { return await fetch(path, { cache: 'no-store', signal: c.signal, ...opt, headers: { 'X-Moontide': '1', ...opt.headers } }); } finally { clearTimeout(t); } };
 
   async function sync() {
-    if (!served) return false;
+    if (!served) return shelve();
     if (busy) { again = true; return online; }
     busy = true;
     try {
@@ -60,12 +73,15 @@
     batch(f) { hold++; try { return f(); } finally { if (!--hold && held) { held = false; touch(); emit('change'); } } },
     async load() {
       const local = read(); if (local) data = local;
+      if (!served && MT.shed) try { const kept = await MT.shed.load(); if (valid(kept)) data = merge({ ...blank(), ...kept }, data).out; MT.shed.tidy(data).catch(() => {}); if (local) dirty = true; else full = Object.keys(kept?.prompts || {}).length > 0; lateOnes(); saved = met.length ? 0 : now(); } catch {}
       const ok = await sync();
       if (!Object.keys(data.prompts).length && !Object.keys(data.folders).length) { data = MT.starter(); touch(); }
       if (served) { setInterval(poll, 3000); addEventListener('focus', poll); document.addEventListener('visibilitychange', poll); }
       else navigator.storage?.persist?.().catch(() => {});
-      addEventListener('storage', e => { if (e.key !== KEY) return; const d = read(); if (d) { const r = merge(data, d); if (r.fromB) { data = r.out; emit('remote'); } } });
-      addEventListener('pagehide', () => { if (dirty) { keep(); if (served) sync(); } });
+      const other = d => { if (!valid(d)) return; const r = merge(data, { ...blank(), ...d }); if (r.fromB) { data = r.out; emit('remote'); } };
+      if (!served && MT.shed) { MT.shed.on(async () => other(await MT.shed.load())); document.addEventListener('visibilitychange', () => { if (document.hidden && dirty) shelve(); }); }
+      addEventListener('storage', e => { if (e.key !== KEY) return; const d = read(); other(d); });
+      addEventListener('pagehide', () => { if (dirty) { keep(); sync(); } });
       return ok;
     },
     folders: () => Object.values(data.folders).filter(f => !f.deleted),

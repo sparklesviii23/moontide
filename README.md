@@ -7,6 +7,8 @@
 A pixel-art prompt saver with a sea, some islands and a cat.<br>
 I made it for myself first, because it was fun. If you want a prompt saver too, here it is.
 
+**[Open it in your browser](https://sparklesviii23.github.io/moontide/)**
+
 <br>
 
 [The islands](#islands) &nbsp;·&nbsp; [Prompts](#prompts) &nbsp;·&nbsp; [Writing](#craft) &nbsp;·&nbsp; [Agents](#agents) &nbsp;·&nbsp; [Saving](#catch) &nbsp;·&nbsp; [Moon and cat](#quiet) &nbsp;·&nbsp; [Files](#private) &nbsp;·&nbsp; [Running it](#start) &nbsp;·&nbsp; [Keys](#keys)
@@ -262,7 +264,9 @@ Drag `Moontide.app` to Applications if you like. Closing the window leaves it in
 
 With the app open, press the globe, or visit <http://localhost:4747>. It is the same library.
 
-No Mac? Open `web/index.html` by itself. Prompts then stay in that browser, so export them now and then. Running agents, reading pictures and saving links need the Mac app.
+No Mac? Use <https://sparklesviii23.github.io/moontide/>. Prompts and pictures are saved in that browser, so each browser has its own library, and clearing its site data deletes it. **Export** makes one file with everything in it, pictures too. The page also opens offline after the first visit.
+
+Running agents, the magic wand, comparing answers, reading links and documents, and the browser extension need the Mac app.
 
 </details>
 
@@ -323,6 +327,7 @@ Plain JavaScript and Swift, with no frameworks. The islands, the waves and the c
 ```text
 web/          the sea, the islands and the library, in plain JavaScript
   js/isle-*   one file for each island
+  js/shed.js  keeps things in the browser when there is no Mac app
 extension/    the browser extension
 macos/        the Mac app, in Swift
 tools/        makes the pixel font and the app icon

@@ -1,5 +1,5 @@
-// Keeps a copy of the page so the bookmark still opens when the Moontide app is closed.
-const CACHE = 'moontide-5', FILES = ['./', 'style.css', 'summon.html', 'js/summon.js', 'icon-32.png', 'icon-512.png', 'manifest.webmanifest', 'fonts/moontide.ttf', ...['icons', 'store', 'isles', 'agents', 'compose', 'extract', 'bottle', 'shore', 'media', 'craft', 'lab', 'sound', 'cat', 'boat', 'isle-kit', 'isle-cove', 'isle-snow', 'isle-observatory', 'isle-harbor', 'isle-garden', 'isle-lagoon', 'isle-hollow', 'voyage', 'beach', 'scene', 'disc', 'map', 'world', 'app'].map(f => `js/${f}.js`)];
+// Keeps a copy of the page so the bookmark still opens offline.
+const CACHE = 'moontide-6', FILES = ['./', 'style.css', 'summon.html', 'js/summon.js', 'icon-32.png', 'icon-512.png', 'manifest.webmanifest', 'fonts/moontide.ttf', ...['icons', 'store', 'shed', 'isles', 'agents', 'compose', 'extract', 'bottle', 'shore', 'media', 'craft', 'lab', 'sound', 'cat', 'boat', 'isle-kit', 'isle-cove', 'isle-snow', 'isle-observatory', 'isle-harbor', 'isle-garden', 'isle-lagoon', 'isle-hollow', 'voyage', 'beach', 'scene', 'disc', 'map', 'world', 'app'].map(f => `js/${f}.js`)];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(FILES)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(k => Promise.all(k.filter(n => n.startsWith('moontide-') && n !== CACHE).map(n => caches.delete(n)))).then(() => self.clients.claim())));
 self.addEventListener('fetch', e => {
