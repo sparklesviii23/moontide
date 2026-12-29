@@ -11,7 +11,7 @@ I made it for myself first, because it was fun. If you want a prompt saver too, 
 
 <br>
 
-[The islands](#islands) &nbsp;·&nbsp; [Prompts](#prompts) &nbsp;·&nbsp; [Writing](#craft) &nbsp;·&nbsp; [Agents](#agents) &nbsp;·&nbsp; [Saving](#catch) &nbsp;·&nbsp; [Moon and cat](#quiet) &nbsp;·&nbsp; [Files](#private) &nbsp;·&nbsp; [Running it](#start) &nbsp;·&nbsp; [Keys](#keys)
+[The islands](#islands) &nbsp;·&nbsp; [Prompts](#prompts) &nbsp;·&nbsp; [Writing](#craft) &nbsp;·&nbsp; [Agents](#agents) &nbsp;·&nbsp; [Saving](#catch) &nbsp;·&nbsp; [Moon and cat](#quiet) &nbsp;·&nbsp; [Files](#files) &nbsp;·&nbsp; [Running it](#start) &nbsp;·&nbsp; [Keys](#keys)
 
 <br>
 
@@ -236,8 +236,8 @@ New finds drift in as bottles. Open one to read the letter inside, then keep it,
 
 <br>
 
-<a id="private"></a>
-<img src="docs/head-private.png" width="100%" alt="Where things are kept">
+<a id="files"></a>
+<img src="docs/head-files.png" width="100%" alt="Where things are kept">
 
 Everything is in `~/Library/Application Support/Moontide/`. The library is one JSON file, with a copy made each day in `backups` (the last 30 are kept). You can export it as JSON or Markdown.
 
