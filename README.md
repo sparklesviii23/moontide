@@ -335,6 +335,8 @@ docs/         the pictures on this page, all taken from the app itself
 build.sh      builds Moontide.app and packs the extension
 ```
 
+[MIT license](LICENSE).
+
 <br>
 
 <div align="center">
