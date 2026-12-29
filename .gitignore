@@ -1,0 +1,9 @@
+# Personal backups, which include a copy of the prompt library
+Backups/
+library*.json
+
+# Built by build.sh
+*.app/
+*.zip
+
+.DS_Store

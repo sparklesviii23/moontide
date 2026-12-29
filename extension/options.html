@@ -1,0 +1,9 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>Moontide</title>
+<style>
+@font-face { font-family: Moontide; src: url(moontide.ttf); }
+* { box-sizing: border-box; margin: 0; } body { min-height: 100vh; display: grid; place-items: center; background: linear-gradient(#0b0d30, #222c78 60%, #5a59b3); color: #e9efff; font: 15px/1.6 Moontide, ui-monospace, monospace; -webkit-font-smoothing: none; }
+main { width: 440px; padding: 26px 28px; background: #17194f; box-shadow: 0 -3px 0 #8d86dc, 0 3px 0 #6a66bd, -3px 0 0 #6a66bd, 3px 0 0 #6a66bd; display: grid; gap: 15px; justify-items: start; } h1 { font-weight: 400; font-size: 30px; line-height: 1.2; color: #dfe9ff; } p { color: #b4bdf0; } button { font: inherit; border: 0; padding: 6px 15px; cursor: pointer; background: #4c3f9e; color: #fff; box-shadow: 0 3px 0 #6a59c9; } button.go { background: #dfe9ff; color: #17194f; box-shadow: 0 3px 0 #9db4ff; } button:focus-visible { outline: 3px solid #ffd9a0; outline-offset: 3px; } #code { font-size: 45px; line-height: 1.1; color: #ffd9a0; letter-spacing: 6px; } label { display: flex; gap: 10px; align-items: center; } [hidden] { display: none !important; } kbd { font: inherit; background: #3d3a94; padding: 0 6px; color: #fff; }
+</style></head>
+<body><main><div id="art"></div><h1 id="head">Moontide</h1><p id="say"></p><div id="code" hidden></div><button id="go" class="go" hidden>Connect</button><label hidden id="asklabel"><input type="checkbox" id="ask"> Always show the capture window before saving</label><p id="how" hidden>On X, press the little moon under a post. Anywhere else, select text and press <kbd>Option Shift M</kbd>, or right-click and choose Send to Moontide.</p><button id="off" hidden>Disconnect</button></main>
+<script src="bottle.js"></script><script src="options.js"></script></body></html>

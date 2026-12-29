@@ -1,0 +1,13 @@
+Moontide for your browser (Chrome, Edge, Brave, Arc)
+
+1. Keep this folder somewhere it can stay. The browser reads it from there.
+2. Open chrome://extensions and turn on Developer mode (top right).
+3. Choose Load unpacked and pick this folder.
+4. A Moontide page opens. Make sure the Moontide app is running, then press Connect.
+5. Moontide on your Mac shows the same code as the page. If they match, choose Allow.
+
+On X, press the little moon under a post. Anywhere else, select text and
+right-click, Send to Moontide, or press Option Shift M.
+You can change that shortcut at chrome://extensions/shortcuts.
+
+If Moontide is closed, captures wait in the browser and sail when it opens.

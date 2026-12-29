@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0b0d30">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>Moontide</title>
+<link rel="icon" href="icon-32.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="yt" aria-hidden="true"></div>
+<canvas id="sea" aria-label="A moon above a quiet sea at night"></canvas>
+<div id="drag"></div>
+<main id="app">
+  <nav id="shelf" class="panel" aria-label="Folders">
+    <header><h1>Moontide</h1><p id="phase"></p></header>
+    <div id="places"></div>
+    <div id="shelves">
+    <div class="rowhead"><span>Agents</span><button id="more" class="mini"></button></div>
+    <div id="agents"></div>
+    <div class="rowhead"><span>Folders</span><button id="addfolder" class="sq" aria-label="New folder" title="New folder"></button></div>
+    <div id="tree"></div>
+    </div>
+    <footer><button id="import" class="mini"></button><button id="export" class="mini"></button><button id="where" class="mini"></button></footer>
+  </nav>
+  <section id="list" class="panel" aria-label="Prompts">
+    <div class="tools"><label class="find"><span id="findico"></span><input id="q" type="search" placeholder="Search prompts" aria-label="Search prompts" autocomplete="off" spellcheck="false"></label><button id="new" class="btn glow"></button></div>
+    <div class="listhead"><h2 id="crumb"></h2><button id="older" class="mini" hidden></button><button id="pics" class="mini" hidden></button><button id="sort" class="mini" title="Change the order"></button></div>
+    <div id="models" hidden></div>
+    <div id="picked" hidden></div>
+    <ul id="cards"></ul>
+  </section>
+  <section id="editor" class="panel" aria-label="Prompt" hidden></section>
+</main>
+<div id="corner"></div>
+<div id="dock"></div>
+<div id="tip" hidden></div>
+<div id="toasts" role="status" aria-live="polite"></div>
+<input id="file" type="file" accept=".json,.txt,.md,.markdown,.pdf,.docx,.rtf,image/*" multiple hidden>
+<script src="js/icons.js"></script>
+<script src="js/store.js"></script>
+<script src="js/isles.js"></script>
+<script src="js/agents.js"></script>
+<script src="js/compose.js"></script>
+<script src="js/extract.js"></script>
+<script src="js/bottle.js"></script>
+<script src="js/shore.js"></script>
+<script src="js/media.js"></script>
+<script src="js/craft.js"></script>
+<script src="js/lab.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/cat.js"></script>
+<script src="js/boat.js"></script>
+<script src="js/isle-kit.js"></script>
+<script src="js/isle-cove.js"></script>
+<script src="js/isle-snow.js"></script>
+<script src="js/isle-observatory.js"></script>
+<script src="js/isle-harbor.js"></script>
+<script src="js/isle-garden.js"></script>
+<script src="js/isle-lagoon.js"></script>
+<script src="js/isle-hollow.js"></script>
+<script src="js/voyage.js"></script>
+<script src="js/beach.js"></script>
+<script src="js/scene.js"></script>
+<script src="js/disc.js"></script>
+<script src="js/map.js"></script>
+<script src="js/world.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
