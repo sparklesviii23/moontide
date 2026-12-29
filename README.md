@@ -1,17 +1,15 @@
 <div align="center">
 
-<img src="docs/hero.webp" width="100%" alt="Moontide: a quiet night sea for your prompts. A pixel-art moon over a purple sea, with a small wooden boat at a dock.">
+<img src="docs/hero.webp" width="100%" alt="Moontide, a prompt saver. A pixel-art moon over a purple sea, with a small wooden boat at a dock.">
 
 <br>
 
-**Every prompt you keep becomes a star above the sea.**
-
-Moontide is a calm, pixel-art home for your prompts.<br>
-It is a Mac app, a web page and a browser extension that share one library, kept on your own computer.
+A pixel-art prompt saver with a sea, some islands and a cat.<br>
+I made it for myself first, because it was fun. If you want a prompt saver too, here it is.
 
 <br>
 
-[The islands](#islands) &nbsp;·&nbsp; [Prompts](#prompts) &nbsp;·&nbsp; [Refine](#craft) &nbsp;·&nbsp; [Agents](#agents) &nbsp;·&nbsp; [Capture](#catch) &nbsp;·&nbsp; [Calm](#quiet) &nbsp;·&nbsp; [Privacy](#private) &nbsp;·&nbsp; [**Set sail**](#start) &nbsp;·&nbsp; [Keys](#keys)
+[The islands](#islands) &nbsp;·&nbsp; [Prompts](#prompts) &nbsp;·&nbsp; [Writing](#craft) &nbsp;·&nbsp; [Agents](#agents) &nbsp;·&nbsp; [Saving](#catch) &nbsp;·&nbsp; [Moon and cat](#quiet) &nbsp;·&nbsp; [Files](#private) &nbsp;·&nbsp; [Running it](#start) &nbsp;·&nbsp; [Keys](#keys)
 
 <br>
 
@@ -23,25 +21,23 @@ It is a Mac app, a web page and a browser extension that share one library, kept
 
 <br>
 
-### The idea
+Prompts I keep turn into stars. Things I save from the web wash up on the beach in bottles. When I send a prompt to an agent, it leaves on a small boat and comes back with the answer.
 
-Prompts end up in notes, old chats, screenshots and posts you meant to save. Moontide gives them one quiet place, and helps you use them once they are there.
-
-One rule shaped all of it: **someone with 2,000 prompts should have an interface just as peaceful as someone with four.** There are no scores, no streaks and no dashboards. New things arrive as bottles on the tide. Answers come back by boat.
+It runs as a Mac app, as a page in the browser, and with a small browser extension.
 
 <br>
 
 <a id="islands"></a>
 <img src="docs/head-islands.png" width="100%" alt="The islands">
 
-Six places to keep your work. Each has its own prompts, folders, favorites, music, weather, sounds and background notes for agents, so research never sits on top of code.
+There are six. Each one keeps its own prompts, folders, music, weather and sounds. Handy for keeping different kinds of work apart.
 
 <table>
 <tr>
 <td width="50%" valign="top">
 <img src="docs/cove.webp" width="100%" alt="Moonlit Cove, a purple night sea with a lighthouse"><br>
 <b>Moonlit Cove</b><br>
-<sub>Where everyone starts. A beach, a lighthouse and a cat.</sub>
+<sub>The first island. A beach, a lighthouse and a cat.</sub>
 </td>
 <td width="50%" valign="top">
 <img src="docs/snow.webp" width="100%" alt="Snowfall Bay, a cabin under northern lights"><br>
@@ -75,14 +71,14 @@ Six places to keep your work. Each has its own prompts, folders, favorites, musi
 </tr>
 </table>
 
-You travel by boat, and the sea changes around you as you go.
+You get between them by boat.
 
 <img src="docs/voyage.webp" width="100%" alt="The boat sails from the purple sea of Moonlit Cove up into the pink clouds of Cloud Garden">
 
-- **Never in your way.** Click or press <kbd>Esc</kbd> to arrive at once. You can also make journeys short or instant in Settings.
-- **Move things between islands.** Drag a prompt or folder onto the compass. Move it, copy it, or show the same one in both places.
-- **Search reaches everywhere.** Results from the island you are on come first, then the rest.
-- **Make your own.** Add islands, name them, and choose their sky, lantern, sail, weather, small details and sounds.
+- Click or press <kbd>Esc</kbd> to skip a journey. They can also be made short or instant in Settings.
+- Drag a prompt or folder onto the compass to move it, copy it, or show it on two islands.
+- Search looks on every island, starting with the one you are on.
+- You can add islands and change their sky, lantern, sail, weather, small details and sounds.
 
 <table>
 <tr>
@@ -91,7 +87,7 @@ You travel by boat, and the sea changes around you as you go.
 </tr>
 <tr>
 <td align="center"><sub>The map. A small lit boat is an agent at work. A shining lamp is an answer waiting.</sub></td>
-<td align="center"><sub>Every island can be changed, down to how loud the wind is.</sub></td>
+<td align="center"><sub>Changing an island.</sub></td>
 </tr>
 </table>
 
@@ -100,7 +96,7 @@ You travel by boat, and the sea changes around you as you go.
 <br>
 
 <a id="prompts"></a>
-<img src="docs/head-prompts.png" width="100%" alt="Every prompt is a star">
+<img src="docs/head-prompts.png" width="100%" alt="Prompts">
 
 <table>
 <tr>
@@ -117,15 +113,11 @@ You travel by boat, and the sea changes around you as you go.
 </tr>
 <tr>
 <td align="center"><img src="docs/icons/globe.svg" width="27" alt=""></td>
-<td><b>Summon it anywhere</b><br>Press <kbd>⌥</kbd> <kbd>Space</kbd> in any Mac app for a small search window. Pin favorites to the menu bar, or type an abbreviation like <code>;;review</code> and watch it become the whole prompt.</td>
+<td><b>Summon</b><br>Press <kbd>⌥</kbd> <kbd>Space</kbd> in any Mac app for a small search window. Pin favorites to the menu bar, or type an abbreviation like <code>;;review</code> to get the whole prompt.</td>
 </tr>
 <tr>
 <td align="center"><img src="docs/icons/pic.svg" width="27" alt=""></td>
 <td><b>Pictures and files</b><br>Keep example images with a prompt, look through them in a gallery, compare before and after, and find similar ones.</td>
-</tr>
-<tr>
-<td align="center"><img src="docs/icons/waves.svg" width="27" alt=""></td>
-<td><b>Quick at any size</b><br>In a test with 5,000 prompts, a search took 48 ms and the sea still moved at 60 frames a second.</td>
 </tr>
 </table>
 
@@ -149,12 +141,12 @@ You travel by boat, and the sea changes around you as you go.
 <br>
 
 <a id="craft"></a>
-<img src="docs/head-craft.png" width="100%" alt="Write and refine">
+<img src="docs/head-craft.png" width="100%" alt="Writing">
 
 <table>
 <tr>
 <td width="44" align="center"><img src="docs/icons/wand.svg" width="27" alt=""></td>
-<td><b>Magic wand</b><br>Ask a model to make a prompt more precise, shorter or free of repetition, or to list its contradictions. You see each change and can leave any of them out. Nothing is altered until you keep it.</td>
+<td><b>Magic wand</b><br>Ask a model to make a prompt more precise, shorter or free of repetition, or to list its contradictions. It shows the changes, and you pick which ones to keep.</td>
 </tr>
 <tr>
 <td align="center"><img src="docs/icons/bit.svg" width="27" alt=""></td>
@@ -181,7 +173,7 @@ You travel by boat, and the sea changes around you as you go.
 <br>
 
 <a id="agents"></a>
-<img src="docs/head-agents.png" width="100%" alt="Send agents to sea">
+<img src="docs/head-agents.png" width="100%" alt="Agents">
 
 Press **Run** and a small boat carries your prompt out. When the answer is ready, the boat comes home and a light goes on. If you have moved to another island by then, a bird flies past with a letter.
 
@@ -201,16 +193,16 @@ Press **Run** and a small boat carries your prompt out. When the answer is ready
 | **Models on this Mac** | With [Ollama](https://ollama.com) | Copies the prompt |
 | **Grok, Perplexity, Mistral, DeepSeek, Copilot, Kimi, Qwen, Meta AI** | No | Yes |
 
-- **Your own plans.** Run uses the tools you are already signed in to and counts toward those plans. Moontide never asks for an API key.
+- **Plans.** Run uses the command line tools you are signed in to, so it counts toward those plans.
 - **Chains.** Choose which prompt runs next. It can wait for your go-ahead or carry straight on.
 - **Follow up.** Reply to an answer, or hand it to a different agent.
 - **Private runs.** Turn on the mask, and the run is forgotten when Moontide closes.
-- **Text only.** Agents are asked to answer in words, and they start in an empty folder, not in your projects.
+- **Text only.** Agents answer in text and start in an empty folder.
 
 <br>
 
 <a id="catch"></a>
-<img src="docs/head-catch.png" width="100%" alt="Catch what drifts by">
+<img src="docs/head-catch.png" width="100%" alt="Saving things you find">
 
 <img src="docs/shot-letter.webp" width="100%" alt="An opened bottle at Coral Lagoon, showing a letter with a prompt and its author">
 
@@ -221,50 +213,36 @@ New finds drift in as bottles. Open one to read the letter inside, then keep it,
 | **X** | Press the little moon under a post. Take the whole thread, one prompt of several, or a piece of it. |
 | **Any web page** | Select text, then right-click and choose Send to Moontide, or press <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>M</kbd>. |
 | **A link** | Paste it onto the sea. |
-| **A picture, screenshot or PDF** | Drop it on the sea. The words are read on your Mac. |
+| **A picture, screenshot or PDF** | Drop it on the sea. Moontide reads the words in it. |
 | **Any Mac app** | Select text, then Services, Send to Moontide. Or use the Share menu. |
 
-- **Credit stays with the author.** Name, link and original wording are kept beside your own version. What is not known is shown as unknown, never guessed.
-- **No duplicates.** Moontide recognizes something it already has.
-- **Nothing gets lost.** If the app is closed, captures wait in the browser and arrive when it opens.
-- **Captured text is only text.** Instructions hidden in a post are never followed while saving it.
+- The author, link and original wording are kept next to your own version. If something is not known, it says so.
+- Saving the same thing twice keeps one copy.
+- If the app is closed, captures wait in the browser until it opens.
 
 <br>
 
 <a id="quiet"></a>
 <img src="docs/head-quiet.png" width="100%" alt="Moon, music and a cat">
 
-- **The real moon.** It shows tonight's phase. Drag it: high makes a strong tide, low makes a still sea, and the sound follows.
-- **Sound made as you listen.** Waves, wind, rain, a fireplace, creaking docks, far bells and an owl. Each island has its own mix, and sliders to change it.
-- **Your music.** Paste a YouTube link and a disc begins to turn. Press eject to take it out. Each island can have its own song.
-- **A cat.** It naps, chases things, sails with you and sometimes brings a gift. You can name it.
-- **Just the sea.** Press <kbd>Z</kbd> and everything else goes away.
-- **Gentle by choice.** Turn down the movement, or keep only the plain ocean. Moontide also follows your Mac's reduced motion setting.
+- **The moon** shows tonight's phase. You can drag it. High means strong waves, low means a still sea.
+- **Sounds:** waves, wind, rain, a fireplace, creaking docks, far bells and an owl. Each island has its own mix, and sliders to change it.
+- **Music:** paste a YouTube link and a disc starts to turn. Each island can have its own song.
+- **The cat** naps, chases things, sails along and sometimes brings a gift. You can name it.
+- Press <kbd>Z</kbd> to hide everything except the sea.
+- Movement can be turned down, or off. It also follows the Mac's reduced motion setting.
 
 <br>
 
 <a id="private"></a>
-<img src="docs/head-private.png" width="100%" alt="Yours, and only yours">
+<img src="docs/head-private.png" width="100%" alt="Where things are kept">
 
-There is no account, no Moontide server and no tracking.
-
-| What | How it works |
-| :-- | :-- |
-| **Where prompts live** | In `~/Library/Application Support/Moontide/`, as plain JSON you can read. |
-| **Backups** | One a day. The last 30 are kept. |
-| **Sending** | A prompt goes to an AI provider only when you press Run, Paste, the wand or Compare. |
-| **Secrets** | Moontide warns you if a prompt seems to contain a password or an API key. |
-| **Network** | The app answers only to this Mac. Other devices on your network cannot reach it. |
-| **Extension** | Runs by itself only on X. It can add prompts and see folder and island names. It cannot read your prompts. |
-| **Abbreviations** | Off until you turn them on. They skip password fields and keep only the few characters after `;;`. |
-| **Leaving** | Export everything as JSON or Markdown whenever you like. |
-
-Going online is always tied to something you did: running an agent, playing a YouTube song, or saving a link and its pictures.
+Everything is in `~/Library/Application Support/Moontide/`. The library is one JSON file, with a copy made each day in `backups` (the last 30 are kept). You can export it as JSON or Markdown.
 
 <br>
 
 <a id="start"></a>
-<img src="docs/head-start.png" width="100%" alt="Set sail">
+<img src="docs/head-start.png" width="100%" alt="Getting it running">
 
 You need macOS 14 or later, the Xcode command line tools and [Node](https://nodejs.org).
 
@@ -275,14 +253,14 @@ cd moontide
 open Moontide.app
 ```
 
-That is all. Drag `Moontide.app` to Applications if you like. Closing the window leaves it in the menu bar, and you can quit it from there.
+Drag `Moontide.app` to Applications if you like. Closing the window leaves it in the menu bar, and you can quit it from there.
 
 <details>
 <summary><b>Use it in a browser</b></summary>
 
 <br>
 
-With the app open, press the globe, or visit <http://localhost:4747>. It is the same library, live in both places.
+With the app open, press the globe, or visit <http://localhost:4747>. It is the same library.
 
 No Mac? Open `web/index.html` by itself. Prompts then stay in that browser, so export them now and then. Running agents, reading pictures and saving links need the Mac app.
 
@@ -297,6 +275,8 @@ No Mac? Open `web/index.html` by itself. Prompts then stay in that browser, so e
 2. Choose **Load unpacked** and pick the `extension` folder. Leave the folder where it is afterwards.
 3. Press **Connect** on the page that opens. If its code matches the one Moontide shows, choose **Allow**.
 
+The extension starts by itself only on X. On other pages it works when you ask it to. It can add prompts and see folder and island names, but it does not read prompts.
+
 You can change the shortcut at `chrome://extensions/shortcuts`. Safari is not supported.
 
 </details>
@@ -306,7 +286,7 @@ You can change the shortcut at `chrome://extensions/shortcuts`. Safari is not su
 
 <br>
 
-Abbreviations, automatic pasting and <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>M</kbd> in other apps need Accessibility permission. Everything else works without it. After a rebuild, macOS may ask again.
+Abbreviations, automatic pasting and <kbd>⌥</kbd> <kbd>⇧</kbd> <kbd>M</kbd> in other apps need Accessibility permission. They are off until you turn them on. After a rebuild, macOS may ask again.
 
 To use the Share menu, turn on Moontide once in System Settings, General, Login Items & Extensions, Sharing.
 
@@ -336,9 +316,9 @@ To use the Share menu, turn on Moontide once in System Settings, General, Login 
 <br>
 
 <a id="inside"></a>
-<img src="docs/head-inside.png" width="100%" alt="Under the hull">
+<img src="docs/head-inside.png" width="100%" alt="How it is made">
 
-Plain JavaScript and Swift. No frameworks, no packages to install, no image files for the scenery. Every island, wave and cat is drawn in code, pixel by pixel, and only the island you are visiting is running.
+Plain JavaScript and Swift, with no frameworks. The islands, the waves and the cat are drawn in code, pixel by pixel.
 
 ```text
 web/          the sea, the islands and the library, in plain JavaScript

@@ -1,1 +1,1 @@
-{ "name": "Moontide", "short_name": "Moontide", "description": "A quiet place by the sea to keep your prompts", "start_url": "./", "display": "standalone", "background_color": "#0b0d30", "theme_color": "#0b0d30", "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }] }
+{ "name": "Moontide", "short_name": "Moontide", "description": "A pixel-art prompt saver", "start_url": "./", "display": "standalone", "background_color": "#0b0d30", "theme_color": "#0b0d30", "icons": [{ "src": "icon-512.png", "sizes": "512x512", "type": "image/png" }] }

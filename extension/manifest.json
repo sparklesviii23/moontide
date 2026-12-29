@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Moontide",
   "version": "1.0",
-  "description": "Send a prompt to your own shore. Works with the Moontide app on this Mac.",
+  "description": "Saves prompts to the Moontide app.",
   "minimum_chrome_version": "120",
   "icons": { "16": "icons/16.png", "32": "icons/32.png", "48": "icons/48.png", "128": "icons/128.png" },
   "permissions": ["storage", "contextMenus", "activeTab", "scripting", "alarms"],
